@@ -1,0 +1,21 @@
+# SOURCES DE DONNÉES - LE KARITÉ AU BURKINA FASO
+
+## Instructions
+Listez ici toutes les sources utilisées pour collecter les données sur le karité.
+
+## Format recommandé
+- Nom de la source
+- URL
+- Type (site web, PDF, article, etc.)
+- Date de collecte
+
+## Exemple
+- Ministère de l'Agriculture et des Aménagements Hydrauliques
+- https://agriculture.gov.bf
+- Site web officiel
+- Collecté le: [date]
+
+---
+
+[Ajoutez vos sources ci-dessous au fur et à mesure de la collecte]
+

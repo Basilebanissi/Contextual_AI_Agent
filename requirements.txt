@@ -1,0 +1,35 @@
+# Modèle d'embeddings
+sentence-transformers>=2.2.0
+
+# Base de données vectorielle
+chromadb>=0.4.0
+
+# LLM
+transformers>=4.30.0
+torch>=2.0.0
+accelerate>=0.20.0
+
+# API Backend
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+
+# Frontend
+streamlit>=1.25.0
+
+# Traitement de données
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web scraping (pour collecte de données)
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+lxml>=4.9.0
+
+# Traitement de texte
+nltk>=3.8.0
+python-dotenv>=1.0.0
+
+# Utilitaires
+python-multipart>=0.0.6
+

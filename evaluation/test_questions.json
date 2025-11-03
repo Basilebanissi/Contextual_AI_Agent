@@ -1,0 +1,37 @@
+{
+  "description": "20 questions de test pour l'évaluation du système RAG sur le karité",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Quelle est la saison de récolte du karité au Burkina Faso ?",
+      "expected_answer": "La récolte du karité se fait généralement entre juin et septembre, pendant la saison des pluies.",
+      "category": "production"
+    },
+    {
+      "id": 2,
+      "question": "Comment transformer le karité en beurre traditionnellement ?",
+      "expected_answer": "La transformation traditionnelle comprend plusieurs étapes : concassage, torréfaction, broyage, malaxage, et filtrage.",
+      "category": "transformation"
+    },
+    {
+      "id": 3,
+      "question": "Quelles sont les zones principales de production de karité au Burkina Faso ?",
+      "expected_answer": "Les zones principales incluent les régions de l'Ouest, du Sud-Ouest, et certaines régions du Centre.",
+      "category": "production"
+    },
+    {
+      "id": 4,
+      "question": "Quel est le prix moyen du karité sur le marché burkinabè ?",
+      "expected_answer": "Le prix varie selon la saison et la qualité, généralement entre X et Y FCFA par kg.",
+      "category": "commercialisation"
+    },
+    {
+      "id": 5,
+      "question": "Quels sont les principaux pays importateurs de karité burkinabè ?",
+      "expected_answer": "Les principaux importateurs incluent les pays européens, les États-Unis, et d'autres pays africains.",
+      "category": "commercialisation"
+    }
+  ],
+  "note": "Ajoutez 15 questions supplémentaires pour atteindre 20 questions totales. Voir GUIDE_DEMARRAGE_KARITE.md pour des exemples."
+}
+
